@@ -1,27 +1,27 @@
 class Lid < Formula
   desc "Run coding agents in a sandbox set up for your project"
   homepage "https://github.com/neoighodaro/lid"
-  version "0.0.16"
+  version "0.0.17"
 
   on_macos do
     on_arm do
-      url "https://github.com/neoighodaro/lid/releases/download/v0.0.16/lid-v0.0.16-darwin-arm64.tar.gz"
-      sha256 "1993db490b0af184d19d0d2f3f9352e4ce328c36b2365450954dc59f6ff4651a"
+      url "https://github.com/neoighodaro/lid/releases/download/v0.0.17/lid-v0.0.17-darwin-arm64.tar.gz"
+      sha256 "f70ad060bbf7d4d2728676784e8e31ba6aabb9b3fc377c13293cbdee37e3021e"
     end
     on_intel do
-      url "https://github.com/neoighodaro/lid/releases/download/v0.0.16/lid-v0.0.16-darwin-amd64.tar.gz"
-      sha256 "178590f96dbf1ffd5146dddf8dd61e9c8807e4f7a006d9112ab90e1417c18386"
+      url "https://github.com/neoighodaro/lid/releases/download/v0.0.17/lid-v0.0.17-darwin-amd64.tar.gz"
+      sha256 "47f58d00848b0820a73c237b7898f6d1250bca1d849eb15d80d11c59b7e1ee9f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/neoighodaro/lid/releases/download/v0.0.16/lid-v0.0.16-linux-arm64.tar.gz"
-      sha256 "73c09a546d27cd1ddb790b711617ed69bc51b49c4f4af273bf291de4bbb9e133"
+      url "https://github.com/neoighodaro/lid/releases/download/v0.0.17/lid-v0.0.17-linux-arm64.tar.gz"
+      sha256 "42cf9a6054e45003f1060cea7efdb45c96a868c02ad4b5eabb183e68e26b3b30"
     end
     on_intel do
-      url "https://github.com/neoighodaro/lid/releases/download/v0.0.16/lid-v0.0.16-linux-amd64.tar.gz"
-      sha256 "16aa9867df34a48446aaa9de03fdc8c9139d30022ff10e242d2956f9a03f6031"
+      url "https://github.com/neoighodaro/lid/releases/download/v0.0.17/lid-v0.0.17-linux-amd64.tar.gz"
+      sha256 "62275635668c555db541a94179865ed11e828cf9a1499aedbede08d6fa516141"
     end
   end
 
